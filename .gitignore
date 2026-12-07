@@ -1,0 +1,19 @@
+# BEGIN Lens Studio managed Agents-Docs block
+.mcp.json
+.cursor/mcp.json
+.vscode/mcp.json
+.codex/config.toml
+.claude/settings.local.json
+# END Lens Studio managed Agents-Docs block
+
+# Local-only files (not part of the submission)
+Cache/
+*.esproj.*.lock
+.remember/
+node_modules/
+spk_debug_key.pem
+.virtual-scene.json
+tempAssetGen/
+
+# Added by Lens Studio (LEAF plugin)
+leaf_plugin_settings.json

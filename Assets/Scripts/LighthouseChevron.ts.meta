@@ -1,0 +1,58 @@
+- !<AssetImportMetadata/6f08e732-a6b9-44a9-830a-d1884544dc13>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> dba19f0f-17f0-435c-beb8-4ff76041e969
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> dba19f0f-17f0-435c-beb8-4ff76041e969
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 694380dc-b998-4d9a-9f70-5df7c8b4e772
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/694380dc-b998-4d9a-9f70-5df7c8b4e772>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 50116915-a122-416d-a416-86d66d6ccb62
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    baseMaterial: false
+    color: false
+    outOfViewDeg: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - baseMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      outOfViewDeg: !<float> 14.000000
+      color: !<Vec4> {x: 1.000000, y: 0.850000, z: 0.400000, w: 1.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">LighthouseChevron – points to things out of view</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input Asset.Material baseMaterial {"hint":"Unlit material cloned for the chevron"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input float outOfViewDeg = 14 {"hint":"A target further than this from the view centre counts as out of view, degrees", "widget":"slider", "min":5, "max":30, "step":0.5}'
+    - '// @input vec4 color = "{1.0, 0.85, 0.4, 1.0}" {"hint":"Chevron colour", "widget":"color"}'
+    - '// @ui {"widget":"group_end"}'

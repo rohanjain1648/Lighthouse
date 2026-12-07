@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/9431e587-0581-48f2-a604-7ee8848d910e>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> d5002043-6323-4282-81b4-0aabecfe0a0e
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> d5002043-6323-4282-81b4-0aabecfe0a0e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> d9cf4a44-ae4f-4c2b-90e6-61d11e1b8ff2
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/d9cf4a44-ae4f-4c2b-90e6-61d11e1b8ff2>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 1e3fd403-9b8e-45e6-94ab-99cbe65a4f41
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    spatial: false
+    volume: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - volume: 0.900000
+      spatial: true
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">LighthouseAudio – spatial chimes and tones</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input float volume = 0.9 {"hint":"Volume of every chime and tone", "widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @input bool spatial = true {"hint":"Turn spatial audio off to hear every sound centred (debugging)"}'
+    - '// @ui {"widget":"group_end"}'

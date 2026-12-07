@@ -1,0 +1,56 @@
+- !<AssetImportMetadata/cce0f070-bdf5-4029-aed3-ee8767bfdcb4>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> a03b1da7-dd74-4851-b38b-a7cf1a6ff1f1
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> a03b1da7-dd74-4851-b38b-a7cf1a6ff1f1
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 586e4392-e49a-43bc-b32a-81ecb0de834f
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/586e4392-e49a-43bc-b32a-81ecb0de834f>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 4086ac4e-1f05-4b83-84ae-d9582d7f065d
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    belowEyeCm: false
+    headCamera: false
+    nearEdgeCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - headCamera: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      nearEdgeCm: !<float> 30.000000
+      belowEyeCm: !<float> 45.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">LighthouseStandIn – virtual table for the preview</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @input SceneObject headCamera {"hint":"The Camera Object; its first forward direction sets where the table goes"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - "// @input float nearEdgeCm = 30 {\"hint\":\"Distance from the head to the table's near edge, cm (brief: about 30 cm in front of the chest)\", \"widget\":\"slider\", \"min\":10, \"max\":80, \"step\":1}"
+    - '// @input float belowEyeCm = 45 {"hint":"How far the table top sits below eye height, cm", "widget":"slider", "min":20, "max":80, "step":1}'
+    - '// @ui {"widget":"group_end"}'

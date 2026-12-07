@@ -1,0 +1,70 @@
+- !<AssetImportMetadata/476238bf-c90e-43dd-a7ef-4842e587f154>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 41d697ce-e01c-40d3-b31b-a11ede7eb148
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 41d697ce-e01c-40d3-b31b-a11ede7eb148
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> cf7d96c9-11b6-46b5-9265-b23c3a54359d
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/cf7d96c9-11b6-46b5-9265-b23c3a54359d>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: c68eb2bd-eb32-47a3-88b8-8e6c81f82146
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    anchorColor: false
+    baseMaterial: false
+    beamColor: false
+    beamDropCm: false
+    beamLengthCm: false
+    beamSweepSec: false
+    beamSweepToDeg: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - baseMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      anchorColor: !<Vec4> {x: 1.000000, y: 0.620000, z: 0.150000, w: 1.000000}
+      beamColor: !<Vec4> {x: 1.000000, y: 0.900000, z: 0.600000, w: 1.000000}
+      beamDropCm: !<float> 22.000000
+      beamLengthCm: !<float> 95.000000
+      beamSweepToDeg: !<float> 70.000000
+      beamSweepSec: 2.500000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">LighthouseCues – anchor bar and beam</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input Asset.Material baseMaterial {"hint":"Unlit material cloned for the anchor and beam"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input vec4 anchorColor = "{1.0, 0.62, 0.15, 1.0}" {"hint":"Anchor bar colour (amber)", "widget":"color"}'
+    - '// @input vec4 beamColor = "{1.0, 0.9, 0.6, 1.0}" {"hint":"Beam colour", "widget":"color"}'
+    - '// @input float beamDropCm = 22 {"hint":"Beam starts this far below the eyes so it is not seen edge-on, cm", "widget":"slider", "min":5, "max":40, "step":1}'
+    - '// @input float beamLengthCm = 95 {"hint":"Beam length, cm", "widget":"slider", "min":40, "max":160, "step":1}'
+    - '// @input float beamSweepToDeg = 70 {"hint":"How far left the beam sweeps, degrees from the midline", "widget":"slider", "min":30, "max":90, "step":1}'
+    - '// @input float beamSweepSec = 2.5 {"hint":"Seconds for one beam sweep", "widget":"slider", "min":0.5, "max":6, "step":0.1}'
+    - '// @ui {"widget":"group_end"}'

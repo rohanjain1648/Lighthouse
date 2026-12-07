@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/d165dc55-f35d-41fb-92fc-445cb901dd9f>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 8295a0e2-9dbf-41ce-8064-df8542b559e2
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 8295a0e2-9dbf-41ce-8064-df8542b559e2
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 5d118895-2ee9-4a1a-8d7c-44daaec271d0
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/5d118895-2ee9-4a1a-8d7c-44daaec271d0>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 261f9731-47b6-4ce9-afd9-4420041f8e11
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    lineWidthCm: false
+    message: false
+    readDistanceCm: false
+    textColor: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - message: Look at the ring to begin.
+      lineWidthCm: !<float> 22.000000
+      readDistanceCm: !<float> 100.000000
+      textColor: !<Vec4> {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">LighthousePromptUI – pre-start instruction line</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input string message = "Look at the ring to begin." {"hint":"The instruction shown before start"}'
+    - '// @input float lineWidthCm = 22 {"hint":"Width of the text line, cm", "widget":"slider", "min":10, "max":40, "step":0.5}'
+    - '// @input float readDistanceCm = 100 {"hint":"Distance the prompt is read from, cm (scales the text)", "widget":"slider", "min":50, "max":150, "step":1}'
+    - '// @input vec4 textColor = "{1.0, 1.0, 1.0, 1.0}" {"hint":"Text colour (keep light: the display is additive)", "widget":"color"}'
+    - '// @ui {"widget":"group_end"}'

@@ -1,0 +1,61 @@
+- !<AssetImportMetadata/b62862ca-70b8-43fa-bd4d-b2d75f754787>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 1635851b-4f43-45ae-ab8b-5be7500b3813
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 1635851b-4f43-45ae-ab8b-5be7500b3813
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 01a8465e-fcd0-4506-b684-9266e5fef8f5
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/01a8465e-fcd0-4506-b684-9266e5fef8f5>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 1ff44ccb-8408-4fa7-afc1-2af9c86449a2
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    baseMaterial: false
+    diameterCm: false
+    fillColor: false
+    glowColor: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - baseMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      diameterCm: !<float> 20.000000
+      glowColor: !<Vec4> {x: 0.550000, y: 0.900000, z: 1.000000, w: 1.000000}
+      fillColor: !<Vec4> {x: 1.000000, y: 0.820000, z: 0.300000, w: 1.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">LighthouseStartRing – look at it (or pinch) to begin</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input Asset.Material baseMaterial {"hint":"Unlit material cloned for the ring"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input float diameterCm = 20 {"hint":"Ring diameter, cm (brief default: about 20 cm)", "widget":"slider", "min":10, "max":40, "step":1}'
+    - '// @input vec4 glowColor = "{0.55, 0.9, 1.0, 1.0}" {"hint":"Glow colour of the ring", "widget":"color"}'
+    - '// @input vec4 fillColor = "{1.0, 0.82, 0.3, 1.0}" {"hint":"Colour of the fill as the look-and-hold completes", "widget":"color"}'
+    - '// @ui {"widget":"group_end"}'

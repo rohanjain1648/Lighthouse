@@ -1,0 +1,101 @@
+- !<AssetImportMetadata/7524c437-2f1c-44ef-906d-66725db9abdf>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> db7b9fea-ed03-45cf-adfc-6e3810ecb69b
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> db7b9fea-ed03-45cf-adfc-6e3810ecb69b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 9ac80b67-09a5-403a-afed-de4b154e1562
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/9ac80b67-09a5-403a-afed-de4b154e1562>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 626c50e1-52e9-45e0-ac2a-0604a4ddb7a1
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    attentionRepeatSec: false
+    audioPlayer: false
+    card: false
+    chevron: false
+    cues: false
+    firstSeed: false
+    focusRing: false
+    focusShowSec: false
+    level: false
+    missedPulseSec: false
+    prompt: false
+    standIn: false
+    startRing: false
+    targets: false
+    testTimeLimitSec: false
+    timeLimitSec: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - standIn: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      targets: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      startRing: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      focusRing: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      audioPlayer: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      prompt: !<MappingBased.AssignableType_6> 00000000-0000-0000-0000-000000000000
+      chevron: !<MappingBased.AssignableType_7> 00000000-0000-0000-0000-000000000000
+      cues: !<MappingBased.AssignableType_8> 00000000-0000-0000-0000-000000000000
+      card: !<MappingBased.AssignableType_9> 00000000-0000-0000-0000-000000000000
+      level: Standard
+      timeLimitSec: !<float> 180.000000
+      firstSeed: !<float> 1.000000
+      missedPulseSec: !<float> 3.000000
+      focusShowSec: 0.150000
+      attentionRepeatSec: !<float> 3.000000
+      testTimeLimitSec: !<float> 0.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">LighthouseMain – session orchestration</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input AssignableType_1 standIn {"hint":"Stand-in table controller (StandIn_Table)"}'
+    - '// @input AssignableType_2 targets {"hint":"Stars / distractors / dots (Targets)"}'
+    - '// @input AssignableType_3 startRing {"hint":"The Start ring (StartRing)"}'
+    - '// @input AssignableType_4 focusRing {"hint":"Look-and-hold focus ring (FocusRing)"}'
+    - '// @input AssignableType_5 audioPlayer {"hint":"Spatial SFX player (Audio)"}'
+    - '// @input AssignableType_6 prompt {"hint":"Pre-start instruction line (Prompt)"}'
+    - '// @input AssignableType_7 chevron {"hint":"Out-of-view pointer (Chevron)"}'
+    - '// @input AssignableType_8 cues {"hint":"Anchor bar + beam (Cues)"}'
+    - '// @input AssignableType_9 card {"hint":"End-of-session result card (Card)"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input string level = "Standard" {"hint":"Starting level", "widget":"combobox", "values":[{"label":"Gentle", "value":"Gentle"}, {"label":"Standard", "value":"Standard"}, {"label":"Busy", "value":"Busy"}]}'
+    - '// @input float timeLimitSec = 180 {"hint":"Session time limit, seconds (brief: 3 minutes for every level)", "widget":"slider", "min":30, "max":600, "step":10}'
+    - '// @input float firstSeed = 1 {"hint":"Layout seed for the first session; Again uses a new seed"}'
+    - '// @input float missedPulseSec = 3 {"hint":"How long missed stars pulse before the card, seconds", "widget":"slider", "min":1, "max":6, "step":0.5}'
+    - '// @input float focusShowSec = 0.15 {"hint":"Head rests this long on a target before the gold ring shows, seconds", "widget":"slider", "min":0, "max":0.5, "step":0.05}'
+    - '// @input float attentionRepeatSec = 3 {"hint":"Repeat the attention tone while something is out of view, seconds", "widget":"slider", "min":1, "max":10, "step":0.5}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Test settings"}'
+    - '// @input float testTimeLimitSec {"hint":"LEAF only: overrides the time limit when > 0. Leave 0 in the Lens."}'
+    - '// @ui {"widget":"group_end"}'

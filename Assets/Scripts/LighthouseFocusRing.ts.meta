@@ -1,0 +1,55 @@
+- !<AssetImportMetadata/db6cdcb1-3cd0-45fd-a098-93c3d4a7224d>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 4bbfc948-b084-4172-9143-e0de69277879
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 4bbfc948-b084-4172-9143-e0de69277879
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> d5e4c625-35db-4667-b9c2-a8f081b62703
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/d5e4c625-35db-4667-b9c2-a8f081b62703>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: a33be1dc-408f-41c6-930e-003df6d6b128
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    baseMaterial: false
+    ringColor: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - baseMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      ringColor: !<Vec4> {x: 1.000000, y: 0.820000, z: 0.300000, w: 1.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">LighthouseFocusRing – look-and-hold feedback</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input Asset.Material baseMaterial {"hint":"Unlit material cloned for the ring"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input vec4 ringColor = "{1.0, 0.82, 0.3, 1.0}" {"hint":"Colour of the ring and its fill", "widget":"color"}'
+    - '// @ui {"widget":"group_end"}'

@@ -1,0 +1,73 @@
+- !<AssetImportMetadata/3b2a19e7-c9c6-4008-9385-3d4494350e09>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 548c79b0-fa55-4db9-80bd-1f56a246be45
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 548c79b0-fa55-4db9-80bd-1f56a246be45
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 2d53e7b7-afe4-4ccd-8340-d4418032e04a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/2d53e7b7-afe4-4ccd-8340-d4418032e04a>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: d636c094-cb9d-40ba-a481-87f675561302
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    anchorColor: false
+    baseMaterial: false
+    buttonHeightCm: false
+    buttonWidthCm: false
+    fillColor: false
+    lineCm: false
+    textColor: false
+    widthCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - baseMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      widthCm: !<float> 36.000000
+      lineCm: 2.600000
+      buttonWidthCm: !<float> 14.000000
+      buttonHeightCm: !<float> 6.000000
+      textColor: !<Vec4> {x: 0.950000, y: 0.950000, z: 0.920000, w: 1.000000}
+      anchorColor: !<Vec4> {x: 1.000000, y: 0.620000, z: 0.150000, w: 1.000000}
+      fillColor: !<Vec4> {x: 1.000000, y: 0.820000, z: 0.300000, w: 1.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">LighthouseCard – end-of-session result card</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input Asset.Material baseMaterial {"hint":"Unlit material cloned for the anchor stripe and button fills"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input float widthCm = 36 {"hint":"Card width, cm (brief: about 36 cm so it fits the ~57 cm view at 100 cm)", "widget":"slider", "min":24, "max":50, "step":1}'
+    - '// @input float lineCm = 2.6 {"hint":"Height of one text line, cm", "widget":"slider", "min":1.5, "max":4, "step":0.1}'
+    - '// @input float buttonWidthCm = 14 {"hint":"Button width, cm (brief: at least 10 cm)", "widget":"slider", "min":10, "max":18, "step":0.5}'
+    - '// @input float buttonHeightCm = 6 {"hint":"Button height, cm", "widget":"slider", "min":4, "max":9, "step":0.5}'
+    - '// @input vec4 textColor = "{0.95, 0.95, 0.92, 1.0}" {"hint":"Text colour (keep light: the display is additive)", "widget":"color"}'
+    - '// @input vec4 anchorColor = "{1.0, 0.62, 0.15, 1.0}" {"hint":"Anchor stripe colour (amber)", "widget":"color"}'
+    - '// @input vec4 fillColor = "{1.0, 0.82, 0.3, 1.0}" {"hint":"Button look-and-hold fill colour", "widget":"color"}'
+    - '// @ui {"widget":"group_end"}'
